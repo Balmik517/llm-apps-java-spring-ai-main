@@ -1,0 +1,11 @@
+spring:
+  ai:
+    ollama:
+      init:
+        pull-model-strategy: when_missing
+      chat:
+        options:
+          model: granite3.2:2b
+      embedding:
+        options:
+          model: nomic-embed-text
